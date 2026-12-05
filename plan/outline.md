@@ -52,12 +52,3 @@ Use smart contracts, a third party identity provider service, IPFS file store, a
 ### Frontend
 - A web GUI frontend for the user interact with the application.
 - Use a static-only React + Typescript frontend.
-
-# Output Formats
-- Add appropriate diagrams for architecture and workflows.
-- Define on-chain and off-chain boundaries clearly.
-- Separate quarto documents (`.qmd`) for each topic:
-    - Design Specification: Outlines the purpose, features, components, workflows of the application. State the on-chain / off-chain boundaries clearly.
-    - Design Justification: Explain design choices made in the design of this application. Consider decisions that makes tradeoffs in decentralization, privacy and fairness, and security considerations where someone may breach rules of the application. Explain how the application prevents / mitigates these issues.
-    - Implementation Specification: The software and interfaces of each application. Design modules and their interfaces (API / function calls), and specify how they interact with each other.
-    - Organisation Rules: Outline the rules of the organisation. Indicate which rules are governed by contract rules.
