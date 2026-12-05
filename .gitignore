@@ -1,0 +1,17 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+/.identity-data/
+/.env
+/frontend/.env
+/frontend/dist/
+/frontend/.next/
+
+# logs
+out.logs
+
+/.quarto/
+**/*.quarto_ipynb

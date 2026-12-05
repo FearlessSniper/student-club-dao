@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  --surface: #fffefa;
+  --background: #f7f5ee;
+  --ink: #182923;
+  --muted: #4b5c54;
+  --border: #d8ded6;
+  --accent: #1f644d;
+  --accent-dark: #174632;
+  --focus: #986014;
+  font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--background);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent-dark); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, textarea { font: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.shell { width: min(100% - 2rem, 68rem); margin: 0 auto; }
+.site-header { background: var(--accent-dark); color: #fff; }
+.header-row, .page-heading, .review-row, .actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.header-row { min-height: 4rem; }
+.site-header a { color: inherit; }
+.brand { font-weight: 700; text-decoration: none; }
+main.shell { padding-block: clamp(2rem, 6vw, 4rem); }
+h1, h2 { font-weight: 650; line-height: 1.12; letter-spacing: -0.035em; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin: 0 0 1.5rem; overflow-wrap: anywhere; }
+h2 { font-size: 1.35rem; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; }
+.page-heading { margin-bottom: 1.5rem; }
+.page-heading h1 { margin: 0; }
+.panel { padding: clamp(1rem, 4vw, 1.75rem); background: var(--surface); border: 1px solid var(--border); border-radius: 0.85rem; }
+.panel + .panel { margin-top: 1rem; }
+.narrow { max-width: 30rem; }
+.panel > :last-child { margin-bottom: 0; }
+.back-link { display: inline-block; margin-bottom: 1rem; }
+form label { display: block; margin-bottom: 1rem; font-weight: 600; }
+input:not([type="hidden"]), textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.55rem 0.7rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #9daea4;
+  border-radius: 0.35rem;
+  font-weight: 400;
+}
+textarea { resize: vertical; }
+.button, button {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+  border-radius: 0.4rem;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover, button:hover { background: var(--accent-dark); }
+.secondary { background: var(--surface); color: var(--accent-dark); }
+.secondary:hover { background: #edf3ef; }
+button:disabled { cursor: wait; opacity: 0.7; }
+.actions { justify-content: start; flex-wrap: wrap; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+code { overflow-wrap: anywhere; }
+.feedback:not(:empty) { padding: 0.7rem 0.9rem; background: #f7ecd8; border-radius: 0.35rem; }
+.status {
+  flex-shrink: 0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+.pending { background: #f8edd2; color: #644512; }
+.approved { background: #dcefe2; color: #1c563a; }
+.rejected { background: #f5e2de; color: #842d26; }
+.capitalized { text-transform: capitalize; }
+.status-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.status-filter a { padding: 0.35rem 0.75rem; border-radius: 0.4rem; text-transform: capitalize; }
+.status-filter a[aria-current="page"] { background: var(--accent-dark); color: white; text-decoration: none; }
+.review-list { margin: 0; padding: 0; list-style: none; }
+.review-list li + li { border-top: 1px solid var(--border); }
+.review-list li { padding-block: 0.65rem; overflow-wrap: anywhere; }
+.review-list li:last-child, .review-list p:last-child { padding-bottom: 0; margin-bottom: 0; }
+.review-row + .meta, .review-link + .meta { margin-top: 0.25rem; }
+.review-link { font-weight: 650; }
+.review-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+dl { display: grid; gap: 0.4rem; }
+dt { color: var(--muted); font-size: 0.9rem; }
+dd { margin: 0 0 0.5rem; overflow-wrap: anywhere; }
+details { border-top: 1px solid var(--border); padding-block: 0.6rem; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 0.5rem 0 0; }
+.evidence-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 42rem) {
+  .review-layout { grid-template-columns: 1fr; }
+  .page-heading { align-items: start; }
+}

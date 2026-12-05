@@ -1,0 +1,24 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/typescript-node
+{
+	"name": "Node.js & TypeScript",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": ".."
+	},
+	"features": {
+		"ghcr.io/rocker-org/devcontainer-features/quarto-cli": {},
+		"ghcr.io/devcontainers/features/docker-in-docker": {
+			"moby": false
+		}
+	},
+	"forwardPorts": [8545],
+	"postCreateCommand": "npm install && npm run build",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"NomicFoundation.hardhat-solidity"
+			]
+		}
+	}
+}

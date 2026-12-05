@@ -1,0 +1,42 @@
+{
+  "name": "Student Club DAO",
+  "version": "1.0.0",
+  "description": "Student Club DAO",
+  "main": "",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "build": "hardhat compile && npm run build --workspace frontend",
+    "demo": "bash scripts/demo.sh | tee out.logs",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "identity:start": "ts-node identity-provider/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "hardhat": "^2.29.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@semaphore-protocol/identity": "4.14.5",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@semaphore-protocol/contracts": "^4.14.5",
+    "ethers": "^6.17.0",
+    "express": "^5.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "allowScripts": {
+    "keccak@3.0.4": true,
+    "secp256k1@4.0.5": true
+  }
+}
